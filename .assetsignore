@@ -1,5 +1,9 @@
-# Lo que no se publica (Cloudflare)
 .wrangler
 .assetsignore
 wrangler.jsonc
 vercel.json
+.git
+.gitignore
+README.md
+CLAUDE.md
+notas
